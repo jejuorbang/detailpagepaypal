@@ -1,0 +1,110 @@
+<!--
+  모이소 쇼핑몰 - 상품 상세 페이지 PayPal 결제 안내 섹션
+  IMWEB 상품 상세 설명글 하단에 삽입 가능한 HTML/Tailwind CSS 코드
+-->
+
+<!-- PayPal 결제 안내 섹션 -->
+<div class="mt-8 mb-6 bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl border border-blue-100 shadow-sm overflow-hidden">
+  <!-- 헤더 영역 -->
+  <div class="bg-white border-b border-blue-100 px-6 py-4">
+    <div class="flex items-center gap-3">
+      <!-- PayPal 아이콘 -->
+      <svg class="w-8 h-8 text-blue-600" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M20.067 8.478c.492.88.556 2.014.3 3.327-.74 3.806-3.276 5.12-6.514 5.12h-.5a.805.805 0 0 0-.794.68l-.04.22-.63 3.993-.028.16a.804.804 0 0 1-.794.68H7.72a.483.483 0 0 1-.477-.558L9.096 7.74a.948.948 0 0 1 .935-.802h2.94c1.033 0 1.9.09 2.572.273 1.611.437 2.644 1.382 2.524 3.267z"/>
+        <path d="M7.265 3.477c.485-.88 1.416-1.477 2.567-1.477h6.156c1.537 0 2.738.322 3.576 1.027.423.356.73.77.937 1.253.492.88.556 2.014.3 3.327-.74 3.806-3.276 5.12-6.514 5.12h-.5a.805.805 0 0 0-.794.68l-.04.22-.63 3.993-.028.16a.804.804 0 0 1-.794.68H7.72a.483.483 0 0 1-.477-.558l1.853-11.36a.948.948 0 0 1 .935-.802h2.94z" opacity=".7"/>
+      </svg>
+      <div>
+        <h3 class="text-lg font-bold text-gray-900">International Payment Guide</h3>
+        <p class="text-sm text-gray-600">해외 고객 결제 안내</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 내용 영역 -->
+  <div class="px-6 py-5">
+    <div class="space-y-4">
+      <!-- 안내 문구 -->
+      <div class="flex gap-3">
+        <div class="flex-shrink-0 mt-1">
+          <svg class="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+          </svg>
+        </div>
+        <div>
+          <p class="text-sm text-gray-700 leading-relaxed">
+            <span class="font-semibold text-gray-900">For international customers,</span>
+            we offer PayPal QR code payment.
+            Click the button below to view the payment guide page.
+          </p>
+          <p class="text-sm text-gray-700 leading-relaxed mt-2">
+            <span class="font-semibold text-gray-900">해외 고객분들께는</span>
+            페이팔 QR 코드 결제 서비스를 제공합니다.
+            아래 버튼을 클릭하여 결제 안내 페이지를 확인하세요.
+          </p>
+        </div>
+      </div>
+
+      <!-- 구분선 -->
+      <div class="border-t border-blue-100"></div>
+
+      <!-- 버튼 영역 -->
+      <div class="flex flex-col sm:flex-row gap-3">
+        <!-- 주요 결제 안내 버튼 -->
+        <a href="/payment-guide" class="flex-1 group bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white rounded-xl px-6 py-4 transition-all duration-300 shadow-md hover:shadow-lg transform hover:-translate-y-0.5">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-3">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z"></path>
+              </svg>
+              <div class="text-left">
+                <div class="font-bold">View PayPal QR Code</div>
+                <div class="text-xs text-blue-100">결제 QR 코드 보기</div>
+              </div>
+            </div>
+            <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+            </svg>
+          </div>
+        </a>
+
+        <!-- 부가 정보 버튼 (선택사항) -->
+        <a href="/faq-international" class="sm:w-auto bg-white hover:bg-gray-50 text-gray-700 border-2 border-gray-200 hover:border-gray-300 rounded-xl px-5 py-4 transition-all duration-300 flex items-center justify-center gap-2">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+          </svg>
+          <span class="text-sm font-medium">FAQ</span>
+        </a>
+      </div>
+
+      <!-- 추가 안내 메시지 -->
+      <div class="bg-white rounded-lg px-4 py-3 border border-blue-100">
+        <div class="flex gap-2">
+          <svg class="w-5 h-5 text-amber-500 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"></path>
+          </svg>
+          <p class="text-xs text-gray-600 leading-relaxed">
+            Please note that for multiple product purchases, you may need to scan the QR code separately for each transaction.
+            We are working on implementing a full international payment gateway for a better experience.
+            <br>
+            <span class="text-gray-500 mt-1 inline-block">
+              여러 상품 구매 시 각 거래마다 QR 코드를 스캔해야 할 수 있습니다. 더 나은 경험을 위해 정식 국제 결제 시스템 도입을 준비 중입니다.
+            </span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 추가 스타일 (필요시) -->
+<style>
+  /* 호버 애니메이션 강화 */
+  @keyframes pulse-subtle {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.8; }
+  }
+
+  .group:hover svg {
+    animation: pulse-subtle 2s ease-in-out infinite;
+  }
+</style>
